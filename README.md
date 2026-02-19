@@ -1,6 +1,6 @@
 # Google Drive Downloader
 
-A Chrome extension to download any Google Drive file using yt-dlp, curl, or wget.
+A Chrome extension to download any Google Drive file using yt-dlp[link: https://github.com/yt-dlp/yt-dlp ]. curl, or wget.
 
 ## Features
 
